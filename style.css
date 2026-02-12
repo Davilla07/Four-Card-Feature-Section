@@ -1,0 +1,201 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  --font-family: "Poppins", sans-serif;
+  --font-size-body: 0.9375rem;
+  --font-size-small: 0.875rem;
+  --font-size-heading: 1.5rem;
+  --font-size-large: 2rem;
+  --font-weight200: 200;
+  --font-weight400: 400;
+  --font-weight600: 600;
+  --color-red: hsl(0, 78%, 62%);
+  --color-cyan: hsl(180, 62%, 55%);
+  --color-orange: hsl(34, 97%, 64%);
+  --color-blue: hsl(212, 86%, 64%);
+  --color-grey500: hsl(234, 12%, 34%);
+  --color-grey400: hsl(212, 6%, 44%);
+  --color-white: hsl(0, 0%, 100%);
+  --spacing-xs: 0.25rem;
+  --spacing-sm: 0.5rem;
+  --spacing-md: 1rem;
+  --spacing-lg: 1.5rem;
+  --spacing-2g: 1.75rem;
+  --spacing-xl: 2rem;
+  --spacing-x2: 3rem;
+  --border-radius: 0.3rem;
+  --border-shadow: 0px 15px 10px rgba(0, 0, 0, 0.1);
+}
+
+body {
+  display: flex;
+  justify-content: center;
+  text-align: center;
+  background-color: var(--color-white);
+}
+
+.general-card-container {
+  max-width: 375px;
+  width: 100%;
+  height: auto;
+  box-shadow: var(--border-shadow);
+  display: flex;
+  padding: var(--spacing-xs);
+  flex-direction: column;
+  margin-top: var(--spacing-x2);
+}
+
+.texts-container {
+  display: flex;
+  flex-direction: column;
+  text-align: center;
+  padding: var(--spacing-xl) var(--spacing-md);
+}
+
+.primary-title {
+  font-family: "Poppins";
+  color: var(--color-grey400);
+  font-weight: var(--font-weight200);
+  font-size: var(--font-size-heading);
+}
+
+.secundary-title {
+  font-family: "Poppins";
+  color: var(--color-grey500);
+  font-weight: var(--font-weight600);
+  font-size: var(--font-size-heading);
+}
+
+.description {
+  font-family: "Poppins";
+  font-size: var(--font-size-body);
+  color: var(--color-grey500);
+  font-weight: var(--font-weight400);
+  padding: var(--spacing-md);
+}
+
+.cards-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  gap: var(--spacing-xl);
+  padding: var(--spacing-2g);
+  text-align: left;
+  font-family: "Poppins";
+}
+
+.card {
+  background-color: var(--color-white);
+  box-shadow: var(--border-shadow);
+  border-radius: var(--border-radius);
+  border-top: 4px solid;
+  padding: var(--spacing-xl);
+}
+
+.card-title {
+  color: var(--color-grey500);
+  font-weight: var(--font-weight600);
+  margin-bottom: var(--spacing-sm);
+}
+
+.card-description {
+  font-size: var(--font-size-small);
+  font-weight: var(--font-weight400);
+  color: var(--color-grey400);
+  margin-bottom: var(--spacing-xl);
+}
+
+.card-image {
+  display: block;
+  margin-left: auto;
+}
+
+.card--cyan {
+  border-top-color: var(--color-cyan);
+}
+
+.card--red {
+  border-top-color: var(--color-red);
+}
+
+.card--orange {
+  border-top-color: var(--color-orange);
+}
+
+.card--blue {
+  border-top-color: var(--color-blue);
+}
+
+/* ============================================
+   MEDIA QUERIES - RESPONSIVIDADE
+   ============================================ */
+
+/* TABLET - 768px e acima */
+@media (min-width: 768px) {
+  .general-card-container {
+    max-width: 768px;
+    box-shadow: none;
+    background-color: transparent;
+  }
+
+  .cards-container {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* DESKTOP - 1440px e acima */
+@media (min-width: 1440px) {
+  .general-card-container {
+    max-width: 1440px;
+    box-shadow: none;
+    background-color: transparent;
+    padding: var(--spacing-md) 12rem;
+  }
+
+  .cards-container {
+    grid-template-columns: repeat(6, 1fr);
+    grid-auto-rows: minmax(120px, auto);
+    gap: var(--spacing-2g);
+  }
+
+  /* Ajuste de tamanho dos cards no desktop para combinar com o design */
+  .card {
+    padding: var(--spacing-lg);
+  }
+
+  .primary-title,
+  .secundary-title {
+    font-size: var(--font-size-large);
+  }
+
+  /* Posicionamento: Supervisor e Calculator nas laterais, dois cards no centro */
+  .card:nth-child(1) {
+    /* Supervisor - esquerda, ocupa colunas 1 e 2, estende por 2 linhas */
+    grid-column: 1 / 3;
+    grid-row: 1 / 3;
+  }
+
+  .card:nth-child(2) {
+    /* Team Builder - meio superior */
+    grid-column: 3 / 5;
+    grid-row: 1 / 2;
+  }
+
+  .card:nth-child(3) {
+    /* Karma - meio inferior */
+    grid-column: 3 / 5;
+    grid-row: 2 / 3;
+  }
+
+  .card:nth-child(4) {
+    /* Calculator - direita, ocupa colunas 5 e 6, estende por 2 linhas */
+    grid-column: 5 / 7;
+    grid-row: 1 / 3;
+  }
+}
