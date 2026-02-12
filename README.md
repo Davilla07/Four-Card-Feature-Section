@@ -20,12 +20,12 @@ Esta é uma solução para o [desafio Four Card Feature Section do Frontend Ment
 
 | Mobile | Tablet | Desktop |
 |--------|--------|---------|
-| ![layout-mobile-screenshot.png](./screenshot-mobile.jpg) | ![layout-tablets-screenshot.png](./screenshot-tablet.jpg) | ![layout-desktop-screenshot.png](./screenshot-desktop.jpg) |
+| ![layout-mobile-screenshot.jpg](./layout-mobile-screenshot.jpg) | ![layout-tablets-screenshot.jpg](./layout-tablets-screenshot.jpg) | ![layout-desktop-screenshot.jpg](./layout-desktop-screenshot.jpg) |
 
 ### Links
 
-- URL da solução: [https://github.com/Davilla07/four-card-feature-section](https://github.com/Davilla07/four-card-feature-section)
-- URL do site ao vivo: [https://davilla07.github.io/four-card-feature-section](https://davilla07.github.io/four-card-feature-section)
+- URL da solução: [https://github.com/Davilla07/Four-Card-Feature-Section.git](https://github.com/Davilla07/Four-Card-Feature-Section.git)
+- URL do site ao vivo: [https://davilla07.github.io/Four-Card-Feature-Section/](https://davilla07.github.io/Four-Card-Feature-Section/)
 
 ## Meu processo
 
